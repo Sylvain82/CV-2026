@@ -213,7 +213,7 @@ window.SITE_DATA = {
       tags: ["PHP / Symfony", "API", "JavaScript", "Docker"],
       description:
         "Site de statistiques de football : classements, matchs du jour, fiches de clubs et meilleurs buteurs, alimenté par l'API gratuite football-data.org. Les clés d'accès restent côté serveur et les réponses sont mises en cache. Hébergé gratuitement sur Render : la première ouverture après une période d'inactivité peut prendre environ une minute.",
-      lien: "https://statfoot-1.onrender.com/",
+      lien: "https://datafoot.fans/",
     },
     {
       titre: "Boutique25 — boutique en ligne",
