@@ -210,9 +210,9 @@ window.SITE_DATA = {
       accueil: true,
       resume: "Classements, matchs du jour, fiches de clubs et meilleurs buteurs, alimentés par l'API football-data.org avec mise en cache côté serveur.",
       image: "assets/img/projets/datafoot.webp",
-      tags: ["PHP / Symfony", "API", "JavaScript", "Docker"],
+      tags: ["PHP / Symfony", "API", "JavaScript", "Docker", "Raspberry Pi"],
       description:
-        "Site de statistiques de football : classements, matchs du jour, fiches de clubs et meilleurs buteurs, alimenté par l'API gratuite football-data.org. Les clés d'accès restent côté serveur et les réponses sont mises en cache. Hébergé gratuitement sur Render : la première ouverture après une période d'inactivité peut prendre environ une minute.",
+        "Site de statistiques de football : classements, matchs du jour, fiches de clubs et meilleurs buteurs, alimenté par l'API gratuite football-data.org. Les clés d'accès restent côté serveur et les réponses sont mises en cache. Auto-hébergé sur un Raspberry Pi dans un conteneur Docker, et publié en HTTPS via un tunnel Cloudflare, sans port ouvert sur la box.",
       lien: "https://datafoot.fans/",
     },
     {
